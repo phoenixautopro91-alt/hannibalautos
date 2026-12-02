@@ -49,6 +49,5 @@ window.VOITURES = [
     travaux: ["Moteur remplacé (octobre 2026)", "Kit de distribution et pompe à eau neufs", "Kit d'embrayage neuf", "Vidange moteur et filtre à huile", "Vidange de la boîte de vitesses", "Climatisation rechargée", "Contrôle technique OK"],
     atouts: ["Diesel sobre, 5 CV fiscaux", "Attelage", "Grand volume intérieur, 5 places"],
     infos: { "1re mise en circulation": "11/2009", "Puissance": "86 ch · 5 CV", "Carrosserie": "Monospace · 5 portes · 5 places", "Couleur": "Beige", "Sellerie": "Tissu", "Norme": "Euro 4 · Crit'Air 3", "Contrôle technique": "Valide", "Équipement": "Attelage", "Historique": "5 propriétaires" },
-    photos: ["img/voitures/modus-01.jpg", "img/voitures/modus-02.jpg", "img/voitures/modus-03.jpg", "img/voitures/modus-04.jpg", "img/voitures/modus-05.jpg", "img/voitures/modus-06.jpg", "img/voitures/modus-07.jpg", "img/voitures/modus-08.jpg", "img/voitures/modus-09.jpg", "img/voitures/modus-10.jpg", "img/voitures/modus-11.jpg", "img/voitures/modus-12.jpg", "img/voitures/modus-13.jpg"] },
-  { statut: "preparation", marque: "Peugeot",    modele: "107" }
+    photos: ["img/voitures/modus-01.jpg", "img/voitures/modus-02.jpg", "img/voitures/modus-03.jpg", "img/voitures/modus-04.jpg", "img/voitures/modus-05.jpg", "img/voitures/modus-06.jpg", "img/voitures/modus-07.jpg", "img/voitures/modus-08.jpg", "img/voitures/modus-09.jpg", "img/voitures/modus-10.jpg", "img/voitures/modus-11.jpg", "img/voitures/modus-12.jpg", "img/voitures/modus-13.jpg"] }
 ];
